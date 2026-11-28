@@ -72,5 +72,12 @@
         "title": "The Manager : Workload Resources",
         "file" : "posts/14-Oct-2026_workload_resources.md",
         "series": "Cloud Nine - II"
+    },
+    {
+        "date" : "2026-11-28",
+        "title": "The Exposer : Services",
+        "file" : "posts/28-Nov-2026_services.md",
+        "series": "Cloud Nine - II"
     }
+
 ]
