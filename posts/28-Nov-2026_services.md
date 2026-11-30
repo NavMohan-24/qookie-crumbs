@@ -45,7 +45,7 @@ The Service API also allows us to specify the type of Service we want. The acces
 <!-- ![service-types](../images/quantum-services-playground/service-types.svg) -->
 
 <figure>
-    <img src="../images/quantum-services-playground/service-types.svg"
+    <img src="./images/quantum-services-playground/service-types.svg"
          alt="service-types">
      <figcaption style="text-align: center; font-weight: bold;">
         Fig 1: Comparison between the different Service types in Kubernetes.
