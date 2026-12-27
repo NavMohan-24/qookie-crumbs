@@ -214,6 +214,32 @@ h1 {
     margin: 20px 0;
 }
 
+.code-row {
+    display: flex;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.code-row figure {
+    flex: 1 1 0;
+    min-width: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.code-row pre {
+    margin: 0;
+    flex: 1;          /* pre fills the space above the caption */
+}
+
+.code-row figcaption {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 6px;
+}
+
+
 @media (max-width: 768px) {
     .container {
         padding: 10px;
@@ -242,4 +268,6 @@ h1 {
         font-size: 0.8em;
         padding: 3px 10px;
     }
+   
+    .code-row { flex-direction: column; }
 }
