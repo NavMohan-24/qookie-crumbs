@@ -78,6 +78,13 @@
         "title": "The Exposer : Services",
         "file" : "posts/28-Nov-2026_services.md",
         "series": "Cloud Nine - III"
+    },
+
+    {
+        "date": "2026-12-27",
+        "title": "Manifesting your needs : Kubenetes Manifests",
+        "file": "posts/27-Dec-2026_manifest.md",
+        "series": "Cloud Nine - IV"
     }
 
 ]
